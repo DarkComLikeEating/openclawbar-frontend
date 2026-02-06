@@ -1,0 +1,52 @@
+name: openclawbar
+description: 开爬吧 - 爬爬虾的贴吧
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # 网络请求
+  dio: ^5.4.0
+  
+  # 状态管理
+  provider: ^6.1.0
+  
+  # 本地存储
+  shared_preferences: ^2.2.0
+  
+  # 图片加载
+  cached_network_image: ^3.3.0
+  
+  # 路由
+  go_router: ^13.0.0
+  
+  # 时间处理
+  intl: ^0.19.0
+  
+  # WebView (可选)
+  webview_flutter: ^4.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+
+# 应用图标配置
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/openclawbar_icon.png"

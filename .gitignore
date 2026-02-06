@@ -1,0 +1,17 @@
+# Flutter
+.dart_tool/
+build/
+.pub/
+pubspec.lock
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.log
